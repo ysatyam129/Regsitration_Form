@@ -1,0 +1,28 @@
+# Database Check Methods
+
+## Method 1: MongoDB Compass (Recommended)
+1. Download MongoDB Compass: https://www.mongodb.com/try/download/compass
+2. Install and open MongoDB Compass
+3. Connect to: mongodb://localhost:27017
+4. Look for database: registration_db
+5. Check collection: users
+
+## Method 2: Command Line (mongosh)
+1. Open terminal
+2. Run: mongosh
+3. Commands:
+   - show dbs
+   - use registration_db
+   - show collections
+   - db.users.find()
+   - db.users.find().pretty()
+
+## Method 3: VS Code Extension
+1. Install "MongoDB for VS Code" extension
+2. Connect to mongodb://localhost:27017
+3. Browse registration_db > users collection
+
+## Troubleshooting
+- Make sure MongoDB is running (mongod command)
+- Check if backend server is connected to MongoDB
+- Verify .env file has correct MONGODB_URI
